@@ -48,6 +48,10 @@ To narzędzie do testów i psuje normalną rozgrywkę.
 
 Mod pisze dziennik do `bin\x64\plugins\cyber_engine_tweaks\gamelog.log` (wymaga CET). Linie `[Kalibracja]` opisują trafienia, kalibrację i walki z bossami. Przy problemie załącz ten plik i opisz, co się działo i o której. Przy awarii gry dołącz też najnowszy folder z `%LOCALAPPDATA%\REDEngine\ReportQueue`.
 
+## Licencja
+
+[MIT](LICENSE). Cyberpunk 2077 i jego zasoby należą do CD PROJEKT RED; repozytorium zawiera tylko kod moda.
+
 ## Odinstalowanie
 
 Usuń `r6\scripts\Kalibracja` (i ewentualnie `mods\KalibracjaDebug` w CET). W zapisie zostaje tylko kilkanaście liczb kalibracji; zmiany statystyk mod nakłada przy każdym wczytaniu, więc po usunięciu przestają działać.
